@@ -46,16 +46,27 @@ body {
     text-decoration: none;
     font-size: 1.25rem;
     color:#ede1d1;
+    transition: background-color, box-shadow;
 }
 
 .navBar ul .home-link a {
     font-size: 3rem;
     color: #d9401e;
-
 }
 
 .navBar ul .home-link {
     margin-right: auto;
+}
+
+.navBar ul li:not(.home-link) > a {
+    transition: background-color, box-shadow;
+}
+
+.navBar ul li:not(.home-link) > a:hover {
+    background-color: #ede1d157;
+    box-shadow: 0 0 0 0.5rem #ede1d157;
+    border-radius: 4px;
+    cursor: pointer;
 }
 
 /*-----------------------------------------------------------------------------------------*/
@@ -89,15 +100,25 @@ body {
 /*-----------------------------------------------------------------------------------------*/
 /*---------------------------------------HERO STATEMENT------------------------------------*/
 /*-----------------------------------------------------------------------------------------*/
+
 .hero-statement {
-    color: #ede1d1;
-    font-size: 2rem;
-    margin: 10rem 0 0 3rem;
-    text-align: center;
+    width: fit-content;
+    margin: 10rem auto 0;
+    text-align: left;
+     color: #ede1d1;
 }
 
-.hero-statement span {
+.hero-statement-large,
+.hero-statement-small {
+    display: block;
+}
+
+.hero-statement-large {
     font-size: 5rem;
+}
+
+.hero-statement-small {
+    font-size: 2rem;
 }
 
 /*-----------------------------------------------------------------------------------------*/
@@ -722,14 +743,18 @@ label {
     }
 /*------------HERO STATEMENT-----------*/
     .hero-statement {
-        font-size: 1rem;
+        width: auto;
         line-height: 1.3;
         margin: 4rem 1.25rem 0;
         text-align: left;
     }
 
-    .hero-statement span {
+    .hero-statement-large {
         font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .hero-statement-small {
+        font-size: 1rem;
     }
 
 /*------------HERO TITLE---------------*/
