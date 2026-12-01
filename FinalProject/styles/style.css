@@ -18,6 +18,14 @@
 }
 
 
+.rubik {
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+
 /*-----------------------------------------------------------------------------------------*/
 /*---------------------------------------BODY----------------------------------------------*/
 /*-----------------------------------------------------------------------------------------*/
@@ -104,7 +112,7 @@ body {
 .hero-statement {
     width: fit-content;
     margin: 10rem auto 0;
-    text-align: left;
+    text-align: right;
      color: #ede1d1;
 }
 
@@ -118,7 +126,8 @@ body {
 }
 
 .hero-statement-small {
-    font-size: 2rem;
+    font-size: 1.5rem;
+    font-family: "Rubik", sans-serif;
 }
 
 /*-----------------------------------------------------------------------------------------*/
@@ -212,18 +221,27 @@ body {
 
 .artist-info p {
     font-size: 1.5rem;
+    font-family: "Rubik", sans-serif;
 }
 
-.artist-info button {
+.artist-info button,
+.artist-info .artist-shop-link {
     font-size:1.5rem;
     padding: 1rem;
     border: none 0px;
     background-color: #a67926;
     color:#ede1d1;
     transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: sans-serif;
 }
 
-.artist-info button:hover {
+.artist-info .artist-shop-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.artist-info button:hover,
+.artist-info .artist-shop-link:hover {
     background-color: #ede1d1;
     color:#130907;
     cursor: pointer;
@@ -258,6 +276,8 @@ body {
 
 .step-cards p {
     font-size: 1.5rem;
+    font-family:  "Rubik", sans-serif;
+    line-height: 1;
 }
 
 .step-cards {
@@ -269,6 +289,10 @@ body {
 
 .commission-button {
     display: block;
+    width: fit-content;
+    text-align: center;
+    text-decoration: none;
+    font-family: sans-serif;
     font-size: 1.5rem;
     margin: 3rem auto 0;
     padding: 1rem;
@@ -308,6 +332,7 @@ body {
     font-size: 1.5rem;
     color: #ede1d1;
     margin-top: -3rem;
+    font-family:  "Rubik", sans-serif;
 }
 
 .form-v2 {
@@ -317,6 +342,7 @@ body {
   margin-top: 0;
   margin-bottom: 0;
   font-size: 1.5rem;
+  font-family:  "Rubik", sans-serif;
 }
 
 .form-v2 fieldset {
@@ -397,6 +423,7 @@ footer p {
     text-align: right;
     margin-top: 3rem;
     margin-right: 14rem;
+    font-family:  "Rubik", sans-serif;
 }
 
 /*-----------------------------------------------------------------------------------------*/
@@ -425,6 +452,7 @@ footer p {
 .newsletter-detail {
     font-size: 1.5rem;
     margin-top: -2rem;
+    font-family:  "Rubik", sans-serif;
 }
 
 .newsletter-fieldset {
@@ -444,6 +472,7 @@ footer p {
   flex-direction: column;
   align-items: flex-start;
   gap: 0.5rem;
+  font-family:  "Rubik", sans-serif;
 }
 
 .newsletter input {
@@ -521,10 +550,12 @@ label {
 .art-note p {
     font-size: 1.5rem;
     margin-top: -2rem;
+    font-family: "Rubik", sans-serif;
 }
 
 .contact p {
     font-size: 1.5rem;
+    font-family: "Rubik", sans-serif;
 }
 
 /*-----------------------------------------------------------------------------------------*/
@@ -596,6 +627,18 @@ label {
 /*-----------------------------------------------------------------------------------------*/
 /*---------------------------------------ARTISTS-------------------------------------------*/
 /*-----------------------------------------------------------------------------------------*/
+#picasso {
+  scroll-margin-top: 20vh; 
+}
+
+#vangogh {
+  scroll-margin-top: 20vh; 
+}
+
+#vinci {
+  scroll-margin-top: 20vh; 
+}
+
 .artist-statement {
     color:#ede1d1;
     font-size: 5rem;
@@ -608,6 +651,16 @@ label {
 .artist-page-featured h2,
 .artist-page-featured p {
     color:#130907;
+}
+
+.artist-page-featured h2 {
+    margin-top: 0;
+}
+
+.artist-page-featured p {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    font-family: "Rubik", sans-serif;
 }
 
 .artist-page-featured {

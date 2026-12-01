@@ -12,6 +12,15 @@
 
   <link rel="stylesheet" href="styles/style.css">
 
+  <!----------------------------fonts-------------------------------->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
 </head>
 <body>
 <!------------------------------navBar------------------------------->
@@ -35,18 +44,18 @@
     <div class="light-background">
       <div class="artwork-overview">
         <div class="search">
-          <label for="filter">Filter by</label>
+          <span>Filter by</span>
           <select name="Price" id="Price">
-            <option value="Price">Price</option>
-            <option value="$1000">$1,000</option>
-            <option value="$2000">$2,000</option>
-            <option value="$3000">$3,000</option>
+            <option value="">Price</option>
+            <option value="1000">$1,000</option>
+            <option value="2000">$2,000</option>
+            <option value="3000">$3,000</option>
           </select>
           <select name="Artist" id="Artist">
-            <option value="Artist">Artist</option>
-            <option value="Vinci">Leonardo da Vinci</option>
-            <option value="Picasso">Pablo Picasso</option>
-            <option value="VanGogh">Vincent van Gogh</option>
+            <option value="">Artist</option>
+            <option value="vinci">Leonardo da Vinci</option>
+            <option value="picasso">Pablo Picasso</option>
+            <option value="van-gogh">Vincent van Gogh</option>
           </select>
         </div>
         <div class="art-note">
@@ -62,23 +71,24 @@
 
 
 <!-------------------------------artwork grid----------------------------->
+    <p id="filter-status" class="filter-status" aria-live="polite" hidden>No artwork matches these filters.</p>
     <div class="art-gallery">
 
-      <figure>
+      <figure data-price="2000" data-artist="van-gogh">
         <img src="images/VanGogh/VanGogh1.jpg.avif" alt="Artwork 1" class="art-1"> <!--VanGogh-->
         <figcaption>
           <span class="art-caption-details"><em><b>Les Alyscamps</b></em><span>$2,000</span></span>
           <span class="art-caption-artist">Vincent van Gogh</span>
         </figcaption>
       </figure>
-      <figure>
+      <figure data-price="1000" data-artist="van-gogh">
         <img src="images/VanGogh/VanGogh2.jpeg" alt="Artwork 1" class="art-2">
         <figcaption>
           <span class="art-caption-details"><em><b>Roses</b></em><span>$1,000</span></span>
           <span class="art-caption-artist">Vincent van Gogh</span>
         </figcaption>
       </figure>
-      <figure>
+      <figure data-price="3000" data-artist="van-gogh">
         <img src="images/VanGogh/VanGogh3.jpg.webp" alt="Artwork 1" class="art-3">
         <figcaption>
           <span class="art-caption-details"><em><b>Starry Night Over the Rhone</b></em><span>$3,000</span></span>
@@ -86,21 +96,21 @@
         </figcaption>
       </figure>
 
-      <figure>
+      <figure data-price="3000" data-artist="vinci">
         <img src="images/Vinci/Vinci1.jpg" alt="Artwork 1" class="art-4"> <!--Vinci-->
         <figcaption>
           <span class="art-caption-details"><em><b>Saint John the Baptist</b></em><span>$3,000</span></span>
           <span class="art-caption-artist">Leonardo da Vinci</span>
         </figcaption>
       </figure>
-      <figure>
+      <figure data-price="1000" data-artist="vinci">
         <img src="images/Vinci/Vinci2.jpg" alt="Artwork 1" class="art-5">
         <figcaption>
           <span class="art-caption-details"><em><b>The Last Supper</b></em><span>$1,000</span></span>
           <span class="art-caption-artist">Leonardo da Vinci</span>
         </figcaption>
       </figure>
-      <figure>
+      <figure data-price="3000" data-artist="vinci">
         <img src="images/Vinci/Vinci3.jpg.webp" alt="Artwork 1" class="art-6">
         <figcaption>
           <span class="art-caption-details"><em><b>Mona Lisa</b></em><span>$3,000</span></span>
@@ -108,21 +118,21 @@
         </figcaption>
       </figure>
 
-      <figure>
+      <figure data-price="2000" data-artist="picasso">
         <img src="images/Picasso/Picasso1.webp" alt="Artwork 1" class="art-7"> <!--Picasso-->
         <figcaption>
           <span class="art-caption-details"><em><b>Le Reve</b></em><span>$2,000</span></span>
           <span class="art-caption-artist">Pablo Picasso</span>
         </figcaption>
       </figure>
-      <figure>
+      <figure data-price="1000" data-artist="picasso">
         <img src="images/Picasso/Picasso2.jpeg" alt="Artwork 1" class="art-8"> 
         <figcaption>
           <span class="art-caption-details"><em><b>Tete de femme 1941</b></em><span>$1,000</span></span>
           <span class="art-caption-artist">Pablo Picasso</span>
         </figcaption>
       </figure>
-      <figure>
+      <figure data-price="2000" data-artist="picasso">
         <img src="images/Picasso/Picasso3.jpg" alt="Artwork 1" class="art-9">
         <figcaption>
           <span class="art-caption-details"><em><b>Tete de femme 1940</b></em><span>$2,000</span></span>
@@ -164,5 +174,38 @@
   </footer>
 </main>
 
+<script>
+  const priceFilter = document.getElementById("Price");
+  const artistFilter = document.getElementById("Artist");
+  const artworkItems = document.querySelectorAll(".art-gallery figure");
+  const filterStatus = document.getElementById("filter-status");
+
+  function filterArtwork() {
+    let visibleCount = 0;
+
+    artworkItems.forEach((artwork) => {
+      const matchesPrice = !priceFilter.value || artwork.dataset.price === priceFilter.value;
+      const matchesArtist = !artistFilter.value || artwork.dataset.artist === artistFilter.value;
+      const isVisible = matchesPrice && matchesArtist;
+
+      artwork.hidden = !isVisible;
+      if (isVisible) visibleCount += 1;
+    });
+
+    filterStatus.hidden = visibleCount > 0;
+  }
+
+  const artistFromUrl = new URLSearchParams(window.location.search).get("artist");
+  const hasMatchingArtist = Array.from(artistFilter.options).some(
+    (option) => option.value === artistFromUrl
+  );
+  if (artistFromUrl && hasMatchingArtist) {
+    artistFilter.value = artistFromUrl;
+  }
+
+  priceFilter.addEventListener("change", filterArtwork);
+  artistFilter.addEventListener("change", filterArtwork);
+  filterArtwork();
+</script>
 </body>
 </html>
