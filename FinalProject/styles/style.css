@@ -841,6 +841,12 @@ label {
     }
 
 /*-------------FEATURED ARTIST---------*/
+    .artist-statement {
+        font-size: 4rem;
+        margin-top: 5rem;
+    }
+
+
     .featured-artist {
         padding: 2rem 1.25rem;
     }
@@ -867,6 +873,18 @@ label {
     .artist-info h1 {
         line-height: 1;
     }
+
+    .artist-info p {
+        text-align: left;  
+        margin-left: 4rem;
+        margin-right: 4rem; 
+    }
+
+    .artist-page-featured .artist-info .art-preview {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
 
 /*--------------COMMISSION SECTION--------*/
     .commission-steps {
@@ -905,6 +923,11 @@ label {
         justify-items: center;
         gap: 2rem;
         padding-bottom: 0;
+    }
+
+    .footer p {
+        margin: 0;
+        text-align: center;
     }
 
     .footer-text > h1 {
