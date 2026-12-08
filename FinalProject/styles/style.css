@@ -52,7 +52,7 @@ body {
     display: flex;
     align-items: flex-end;
     text-decoration: none;
-    font-size: 1.25rem;
+    font-size: 1.5rem;
     color:#ede1d1;
     transition: background-color, box-shadow;
 }
@@ -144,7 +144,7 @@ body {
     font-size: 1.5rem;
     background-color:#00000080;
     margin-left: 10rem;
-    margin-top: 3rem;
+    margin-top: 5rem;
     border: solid .25px #ede1d1;
     padding: 1rem;
     letter-spacing: .1rem;
@@ -178,7 +178,7 @@ body {
 }
 
 .featured-title {
-    font-size: 5rem;
+    font-size: 4rem;
     text-align: center;
     color: #130907;
 }
@@ -198,7 +198,8 @@ body {
     display: flex;
     justify-content: center;
     gap: 8rem;
-    margin-top: -2rem;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
 }
 
 /*-----------------------------------------------------------------------------------------*/
@@ -209,6 +210,8 @@ body {
     width: 25rem;
     height: 30rem;
     object-fit: cover;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
 }
 
 .featured-artist {
@@ -236,17 +239,18 @@ body {
 }
 
 .artist-info h1 {
-    font-size: 5rem;
-    color:#ede1d1;
-}
-
-.artist-info h2 {
-    font-size: 3rem;
+    font-size: 4rem;  
     color: #a67926;
 }
 
+.artist-info h2 {
+    font-size: 2.5rem;
+    color:#ede1d1;
+}
+
 .artist-info p {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
+    line-height: 1.2;
     font-family: "Rubik", sans-serif;
     font-weight: 200;
 }
@@ -255,6 +259,7 @@ body {
 .artist-info .artist-shop-link {
     font-size:1.5rem;
     padding: 1rem;
+    margin-top: 2rem;
     border: none 0px;
     background-color: #a67926;
     color:#ede1d1;
@@ -278,17 +283,17 @@ body {
 /*---------------------------------------COMMISSION CONTENT--------------------------------*/
 /*-----------------------------------------------------------------------------------------*/
 .commission-title {
-    font-size: 5rem;
+    font-size: 4rem;
     color:#130907;
     text-align: center;
-    margin-top: 2rem;
+    margin-top: 5rem;
 }
 
 .commission-steps {
     display: flex;
     gap: 8rem;
     justify-content: center;
-    margin-top: -2rem;
+    margin-top: 5rem;
 }
 
 .step-cards h2 {
@@ -298,7 +303,7 @@ body {
     font-weight: bold;
     text-align: center;
     color:#f6f1e9;
-    background-color:#90adbf;
+    background-color: #d9401e;
     border-radius: 50%;
     width: 7rem;
     height: 7rem;
@@ -309,17 +314,18 @@ body {
 
 .step-cards h3 {
     font-size: 2.5rem;
-    color: #90adbf;
-    margin-top: 4rem;
+    color: #130907;
+    margin-top: 2rem;
     text-align: center;
 }
 
 .step-cards p {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     font-family:  "Rubik", sans-serif;
     font-weight: 200;
-    line-height: 1;
+    line-height: 1.2;
     text-align: center;
+    margin-top: -1rem;
 }
 
 .step-cards {
@@ -341,8 +347,8 @@ body {
     border: none;
     color:#ede1d1;
     background-color: #d9401e;
-    margin-bottom: 2rem;
-    margin-top: 4rem;
+    margin-bottom: 5rem;
+    margin-top: 5rem;
     transition: background-color  0.3s ease, color 0.3s ease;
 }
 
@@ -363,18 +369,19 @@ body {
 .application-title {
     text-align: center;
     margin-bottom: 4rem;
+    margin-top: 5rem;
 }
 
 .application-title h2 {
-    font-size: 5rem;
-    color:#ede1d1;
+    font-size: 4rem;
+    color:#90adbf;
 }
 
 .application-title h3 {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     font-weight: 200;
     color: #ede1d1;
-    margin-top: -3rem;
+    margin-top: -2rem;
     font-family:  "Rubik", sans-serif;
 }
 
@@ -382,9 +389,10 @@ body {
   width: min(82rem, 80%);
   box-sizing: border-box;
   margin: 0 auto;
-  margin-top: 0;
-  margin-bottom: 0;
-  font-size: 1.5rem;
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+  font-size: 1.2rem;
+  font-weight: 200;
   font-family:  "Rubik", sans-serif;
 }
 
@@ -398,7 +406,7 @@ body {
 
 .form-v2 label {
   font-weight: 200;
-  color: #90adbf;
+  color: #ede1d1;
 }
 
 .contact-fields {
@@ -412,7 +420,8 @@ body {
   width: 100%;
   box-sizing: border-box;
   padding: 1rem;
-  font-size: 1.5rem;
+  margin-top: .5rem;
+  font-size: 1.2rem;
   border: none;
   background-color:#ede1d1;
 }
@@ -560,7 +569,8 @@ footer p {
 
 .search {
     font-size: 2rem;
-    font-weight: bold;
+
+
 }
 
 .search input,
@@ -593,17 +603,23 @@ label {
     color:#d9401e;
 }
 
+.art-note-contact {
+    display: flex;
+    flex-direction: column;
+}
+
 .art-note p {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     margin-top: -2rem;
     font-family: "Rubik", sans-serif;
     font-weight: 200;
 }
 
 .contact p {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     font-family: "Rubik", sans-serif;
     font-weight: 200;
+    margin-top: 1rem;
 }
 
 /*-----------------------------------------------------------------------------------------*/
@@ -614,6 +630,7 @@ label {
     font-size: 5rem;
     text-align: center;
     margin-top: 10rem;
+    margin-bottom: 5rem;
 }
 
 .art-gallery {
@@ -625,6 +642,8 @@ label {
 }
 
 .art-gallery figure {
+    display: grid;
+    display: grid;
     min-width: 0;
     margin: 0;
 }
@@ -636,6 +655,7 @@ label {
     width: 88%;
     font-size: 1.5rem;
     margin-top: 1rem;
+    justify-self: center;
 }
 
 .art-caption-details {
@@ -649,27 +669,11 @@ label {
 }
 
 .art-gallery img {
-  width: 100%;
+  width: 88%;
   height: auto;
   display: block;
-}
-
-.art-gallery img:nth-child(3n + 1) {
-  width: 88%;
-  justify-self: start;
-  margin-top: 1rem;
-}
-
-.art-gallery img:nth-child(3n + 2) {
-  width: 76%;
-  justify-self: end;
-  margin-top: 7rem;
-}
-
-.art-gallery img:nth-child(3n) {
-  width: 94%;
   justify-self: center;
-  margin-top: 3rem;
+  margin-top: 1rem;
 }
 
 /*-----------------------------------------------------------------------------------------*/
@@ -692,9 +696,15 @@ label {
     font-size: 5rem;
     text-align: center;
     margin-top: 5rem;
+    margin-bottom: 5rem;
 }
 
 /*-------arists cards----------*/
+
+.featured-artist .artist-page-featured {
+    margin-bottom: -5rem;
+}
+
 .artist-page-featured h1,
 .artist-page-featured h2,
 .artist-page-featured p {
@@ -709,14 +719,19 @@ label {
     font-size: 1.2rem;
     line-height: 1.2;
     font-family: "Rubik", sans-serif;
+
 }
 
 .artist-page-featured {
   width: calc(100% - 2rem);
   max-width: 75rem;
   margin-inline: auto;
-  padding: clamp(1.25rem, 5vw, 4rem);
+  padding: clamp(1.25rem, 3vw, 2rem);
   box-sizing: border-box;
+}
+
+.artist-page-featured .featured-artist-content > img {
+  margin-block: 3rem;
 }
 
 .artist-page-featured .featured-artist-content {
@@ -727,7 +742,7 @@ label {
   display: block;
   width: min(100%, 6rem);
   height: auto;
-  margin: 1.5rem 0;
+  margin: .5rem 0;
 
 }
 
@@ -768,7 +783,7 @@ label {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
-  font-size: 1.5rem;
+
 }
 
 .search select {
@@ -776,20 +791,15 @@ label {
   font-size: .5rem;
 }
 
-.art-note h3 {
-    font-size: 1.5rem;
-}
 
 .art-note p {
   margin-top: -1.25rem;
   line-height: 1;
-  font-size: 1rem;
+
 }
 
 .contact p {
-    font-size: 1rem;
-    margin-top: -1.25rem;
-    line-height: 1;
+    margin-top: 1rem;
 }
 
 .art-note br {
@@ -806,18 +816,8 @@ label {
     width: 92%;
   }
 
-  .art-gallery img:nth-child(3n + 1) {
+  .art-gallery img {
     width: 92%;
-    margin-top: 0;
-  }
-
-  .art-gallery img:nth-child(3n + 2) {
-    width: 80%;
-    margin-top: 2rem;
-  }
-
-  .art-gallery img:nth-child(3n) {
-    width: 94%;
     margin-top: 1rem;
   }
 }
@@ -930,6 +930,10 @@ label {
 
     .artist-info h1 {
         line-height: 1;
+    }
+
+    .artist-page-featured h2 {
+        margin-top: -4rem;
     }
 
     .artist-info p {
