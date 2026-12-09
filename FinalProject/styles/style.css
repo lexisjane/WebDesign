@@ -46,6 +46,7 @@ body {
     gap: 5rem;
     padding: 0 3rem;
     color: #ede1d1;
+    letter-spacing: .1em;
 }
 
 .navBar ul a {
@@ -144,10 +145,11 @@ body {
     font-size: 1.5rem;
     background-color:#00000080;
     margin-left: 10rem;
-    margin-top: 5rem;
+    margin-top: 4rem;
     border: solid .25px #ede1d1;
     padding: 1rem;
     letter-spacing: .1rem;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.09);
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -185,9 +187,17 @@ body {
 
 .featured-cards img {
     display: block;
-    width: 22rem;
-    height: 25rem;
+    width: 25rem;
+    height: 30rem;
+/*    width: 22rem;
+    height: 25rem; */
     object-fit: cover;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.09);
+    transition: transform 0.3s ease;
+}
+
+.featured-cards img:hover {
+    transform: translateY(-6px);
 }
 
 .featured-cards p {
@@ -197,7 +207,7 @@ body {
 .featured-work {
     display: flex;
     justify-content: center;
-    gap: 8rem;
+    gap: 4rem;
     margin-top: 5rem;
     margin-bottom: 5rem;
 }
@@ -210,8 +220,14 @@ body {
     width: 25rem;
     height: 30rem;
     object-fit: cover;
-    margin-top: 4rem;
-    margin-bottom: 4rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.09);
+    transition: transform 0.3s ease;
+}
+
+.featured-artist img:hover {
+    transform: translateY(-6px);
 }
 
 .featured-artist {
@@ -263,6 +279,7 @@ body {
     border: none 0px;
     background-color: #a67926;
     color:#ede1d1;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.09);
     transition: background-color 0.3s ease, color 0.3s ease;
     font-family: sans-serif;
 }
@@ -294,6 +311,7 @@ body {
     gap: 8rem;
     justify-content: center;
     margin-top: 5rem;
+  
 }
 
 .step-cards h2 {
@@ -333,6 +351,12 @@ body {
     line-height: 1rem;
     background-color: #f6f1e9;
     padding: 3rem;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.09);
+    transition:  transform 0.3s ease;
+}
+
+.step-cards:hover {
+    transform: translateY(-6px);
 }
 
 .commission-button {
@@ -349,6 +373,7 @@ body {
     background-color: #d9401e;
     margin-bottom: 5rem;
     margin-top: 5rem;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.09);
     transition: background-color  0.3s ease, color 0.3s ease;
 }
 
@@ -356,6 +381,7 @@ body {
     background-color:#ede1d1;
     color:#130907;
     cursor: pointer;
+    
 }
 /*-----------------------------------------------------------------------------------------*/
 /*---------------------------------------ARTIST APPLICATION--------------------------------*/
@@ -423,7 +449,7 @@ body {
   margin-top: .5rem;
   font-size: 1.2rem;
   border: none;
-  background-color:#ede1d1;
+  background-color:#f6f1e9;;
 }
 
 .message-field textarea {
@@ -455,7 +481,7 @@ body {
 }
 
 .form-v2 button:hover {
-  background-color:#ede1d1;
+  background-color:#f6f1e9;
   color:#130907; 
 }
 /*-----------------------------------------------------------------------------------------*/
@@ -538,7 +564,7 @@ footer p {
   padding: 0.75rem 1rem;
   font-size: 1.25rem;
   border-radius: 0;
-  background-color:#ede1d1;
+  background-color:#f6f1e9;
 }
 
 .subscribe-button button {
@@ -569,8 +595,6 @@ footer p {
 
 .search {
     font-size: 2rem;
-
-
 }
 
 .search input,
@@ -674,6 +698,7 @@ label {
   display: block;
   justify-self: center;
   margin-top: 1rem;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.09);
 }
 
 /*-----------------------------------------------------------------------------------------*/
@@ -743,6 +768,7 @@ label {
   width: min(100%, 6rem);
   height: auto;
   margin: .5rem 0;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.09);
 
 }
 
