@@ -613,6 +613,10 @@ label {
     border-radius: 0;
 }
 
+.art-gallery figure[hidden] {
+  display: none;
+}
+
 #Price, 
 #Artist {
     font-family: "Rubik", sans-serif;
@@ -795,7 +799,6 @@ label {
 /*-----------------------------------------------------------------------------------------*/
 /*---------------------------------------MEDIA QUERIES-------------------------------------*/
 /*-----------------------------------------------------------------------------------------*/
-
 
 /*-------------ART GALLERY------------------*/
 @media (max-width: 1024px) {
@@ -1045,4 +1048,18 @@ label {
         box-sizing: border-box;
     }
 
+}
+/*--------------SMALL PHONE-----------------*/
+@media (max-width: 390px) {
+
+ .step-cards h3 {
+    line-height: 1;
+}
+
+ .artist-info p {
+    display: block;
+    width: 90%;
+    margin-inline: auto;
+
+}
 }
