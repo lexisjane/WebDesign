@@ -82,7 +82,7 @@ body {
 /*-----------------------------------------------------------------------------------------*/
 .hero-image {
   position: relative;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.801), rgba(0, 0, 0, 0.5)),
+  background-image: linear-gradient(rgba(0, 0, 0, 0.801), rgba(0, 0, 0, 0.247)),
                     url("../images/placeholder.jpg");
   background-size: cover;
   background-position: center;
