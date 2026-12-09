@@ -1,0 +1,1009 @@
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------FONTS---------------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+
+.libre-baskerville {
+  font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Fanlste";
+  src: url("../fonts/fanlste.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+
+.rubik {
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------BODY----------------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+body {
+    margin: 0;
+    background-color: #130907;
+    font-family: "Fanlste", serif;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------NAVBAR--------------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+.navBar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    align-items: baseline;
+    gap: 5rem;
+    padding: 0 3rem;
+    color: #ede1d1;
+}
+
+.navBar ul a {
+    display: flex;
+    align-items: flex-end;
+    text-decoration: none;
+    font-size: 1.5rem;
+    color:#ede1d1;
+    transition: background-color, box-shadow;
+}
+
+.navBar ul .home-link a {
+    font-size: 3rem;
+    color: #d9401e;
+}
+
+.navBar ul .home-link {
+    margin-right: auto;
+}
+
+.navBar ul li:not(.home-link) > a {
+    transition: background-color, box-shadow;
+}
+
+.navBar ul li:not(.home-link) > a:hover {
+    background-color: #ede1d157;
+    box-shadow: 0 0 0 0.5rem #ede1d157;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------HERO IMAGE----------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+.hero-image {
+  position: relative;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.801), rgba(0, 0, 0, 0.247)),
+                    url("../images/placeholder.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.hero-image .navBar a {
+    color: inherit;
+}
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------NAVBAR HR-----------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+.navBar hr {
+    border: none;
+    height: 1px;
+    background-color: black;
+}
+
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------HERO STATEMENT------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+
+.hero-statement {
+    width: fit-content;
+    margin: 8rem auto 0;
+    padding-bottom: 5rem;
+    text-align: center;
+    color: #ede1d1;
+
+}
+
+.hero-statement-large,
+.hero-statement-small {
+    display: block;
+}
+
+.hero-statement-large {
+    font-size: 5rem;
+    line-height: 1;
+}
+
+.hero-statement-small {
+    margin-top: 1rem;
+    font-size: 1.5rem;
+    letter-spacing: .1rem;
+    font-family: "Rubik", sans-serif;
+    font-weight: 200;
+}
+
+.artist-shop-button {
+    align-self: flex-start;
+    width: fit-content;
+    text-decoration: none;
+    color:#ede1d1;
+    font-size: 1.5rem;
+    background-color:#00000080;
+    margin-left: 10rem;
+    margin-top: 5rem;
+    border: solid .25px #ede1d1;
+    padding: 1rem;
+    letter-spacing: .1rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.artist-shop-button:hover {
+    background-color: #ede1d157;
+    cursor: pointer;
+}
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------HERO TITLE----------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+.hero-title {
+    color: #ede1d1;
+    font-size: 15rem;
+    line-height: 1;
+    position: absolute;
+    left: 3rem;
+    bottom: -0.25em;
+    margin: 0;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------FEATURED CONTENT----------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+.light-background {
+    background-color:#ede1d1;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.featured-title {
+    font-size: 4rem;
+    text-align: center;
+    color: #130907;
+}
+
+.featured-cards img {
+    display: block;
+    width: 22rem;
+    height: 25rem;
+    object-fit: cover;
+}
+
+.featured-cards p {
+    font-size: 1.5rem;
+}
+
+.featured-work {
+    display: flex;
+    justify-content: center;
+    gap: 8rem;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------FEATURED ARTIST-----------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+.featured-artist img {
+    display: block;
+    width: 25rem;
+    height: 30rem;
+    object-fit: cover;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+}
+
+.featured-artist {
+ /*   background-color:#3e1921; */
+    padding: 5rem;
+    margin: 0;
+}
+
+.featured-artist-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8rem;
+    width: 100%;
+    max-width: 80rem;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+.artist-info {
+    min-width: 0;
+    color:#ede1d1;
+    line-height: 2rem;
+
+}
+
+.artist-info h1 {
+    font-size: 4rem;  
+    color: #a67926;
+}
+
+.artist-info h2 {
+    font-size: 2.5rem;
+    color:#ede1d1;
+}
+
+.artist-info p {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    font-family: "Rubik", sans-serif;
+    font-weight: 200;
+}
+
+.artist-info button,
+.artist-info .artist-shop-link {
+    font-size:1.5rem;
+    padding: 1rem;
+    margin-top: 2rem;
+    border: none 0px;
+    background-color: #a67926;
+    color:#ede1d1;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: sans-serif;
+}
+
+.artist-info .artist-shop-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.artist-info button:hover,
+.artist-info .artist-shop-link:hover {
+    background-color: #ede1d1;
+    color:#130907;
+    cursor: pointer;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------COMMISSION CONTENT--------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+.commission-title {
+    font-size: 4rem;
+    color:#130907;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+.commission-steps {
+    display: flex;
+    gap: 8rem;
+    justify-content: center;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+.step-cards h2 {
+    display: grid;
+    place-items: center;
+    font-size: 5rem;
+    font-weight: bold;
+    text-align: center;
+    color:#f6f1e9;
+    background-color: #d9401e;
+    border-radius: 50%;
+    width: 7rem;
+    height: 7rem;
+    margin: 0 auto;
+    line-height: 1.6;
+
+}
+
+.step-cards h3 {
+    font-size: 2.5rem;
+    color: #130907;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.step-cards p {
+    font-size: 1.2rem;
+    font-family:  "Rubik", sans-serif;
+    font-weight: 200;
+    line-height: 1.2;
+    text-align: center;
+    margin-top: 0rem;
+}
+
+.step-cards {
+    color:#130907;
+    line-height: 1rem;
+    background-color: #f6f1e9;
+    padding: 3rem;
+}
+
+.commission-button {
+    display: block;
+    width: fit-content;
+    text-align: center;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 1.5rem;
+    margin: 3rem auto 0;
+    padding: 1.5rem;
+    border: none;
+    color:#ede1d1;
+    background-color: #d9401e;
+    margin-bottom: 1rem;
+    margin-top: 3rem;
+    transition: background-color  0.3s ease, color 0.3s ease;
+}
+
+.commission-button:hover {
+    background-color:#f6f1e9;
+    color:#130907;
+    cursor: pointer;
+}
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------ARTIST APPLICATION--------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+.application-section {
+    background-color:#130907;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+.application-title {
+    text-align: center;
+    margin-bottom: 4rem;
+    margin-top: 5rem;
+}
+
+.application-title h2 {
+    font-size: 4rem;
+    color:#90adbf;
+}
+
+.application-title h3 {
+    font-size: 1.2rem;
+    font-weight: 200;
+    color: #ede1d1;
+    margin-top: -2rem;
+    font-family:  "Rubik", sans-serif;
+}
+
+.form-v2 {
+  width: min(82rem, 80%);
+  box-sizing: border-box;
+  margin: 0 auto;
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+  font-size: 1.2rem;
+  font-weight: 200;
+  font-family:  "Rubik", sans-serif;
+}
+
+.form-v2 fieldset {
+  border: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem 4rem;
+}
+
+.form-v2 label {
+  font-weight: 200;
+  color: #ede1d1;
+}
+
+.contact-fields {
+  display: grid;
+  gap: 2rem;
+}
+
+.contact-fields input,
+.message-field textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1rem;
+  margin-top: .5rem;
+  font-size: 1.2rem;
+  border: none;
+  background-color:#ede1d1;
+}
+
+.message-field textarea {
+  min-height: 14rem;
+  resize: vertical;
+}
+
+
+.form-v2 .form-actions {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.form-v2 button {
+  display: flex;
+  justify-content: flex-end;
+  background-color: #90adbf;
+  color: #ede1d1;
+  font-size: 1.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin: 0;
+  padding: 1rem;
+  margin-top: -6rem;
+}
+
+.form-v2 button:hover {
+  background-color:#ede1d1;
+  color:#130907; 
+}
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------FOOTER--------------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+footer {
+    color:#ede1d1;
+    margin-top: 2rem;
+}
+
+footer h1 {
+    font-size: 10rem;
+    color:#d9401e;
+}
+
+footer p {
+    text-align: center;
+    margin-top: 3rem;
+    font-family:  "Rubik", sans-serif;
+    font-weight: 200;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------NEWSLETTER----------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+
+.footer-text {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 0.25em;
+    gap: 20rem;
+}
+
+.footer-text > h1 {
+    align-self: flex-end;
+    margin: 0;
+    line-height: 1;
+    transform: translateY(0.25em);
+}
+
+.newsletter-title {
+    font-size: 3rem;
+}
+
+.newsletter-detail {
+    font-size: 1.5rem;
+    margin-top: -2rem;
+    font-family:  "Rubik", sans-serif;
+    font-weight: 200;
+}
+
+.newsletter-fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+.newsletter {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.newsletter label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-family:  "Rubik", sans-serif;
+  font-weight: 200;
+}
+
+.newsletter input {
+  box-sizing: border-box;
+  border: none;
+  width: min(35rem, 100%);
+  min-height: 3.5rem;
+  padding: 0.75rem 1rem;
+  font-size: 1.25rem;
+  border-radius: 0;
+  background-color:#ede1d1;
+}
+
+.subscribe-button button {
+    border: none;
+    padding: 1rem;
+    font-size: 1.3rem;
+    background-color:#a67926;
+    color:#ede1d1;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-button button:hover {
+    background-color:#ede1d1;
+    color:#130907;
+}
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------SEARCH--------------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+
+.artwork-overview {
+    display: flex;
+    justify-content: center;
+    gap: 8rem;
+    align-items: baseline;
+    color: #130907;
+}
+
+.search {
+    font-size: 2rem;
+
+
+}
+
+.search input,
+label {
+    border-radius: 0;
+}
+
+#Price, 
+#Artist {
+    appearance: none; 
+    -webkit-appearance: none;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 0;
+    padding: 0.5rem 2rem 0.5rem 0.75rem;
+    color: #130907;
+    background-color: #a67926;
+    background-image:
+        linear-gradient(45deg, transparent 50%, currentColor 50%),
+        linear-gradient(135deg, currentColor 50%, transparent 50%);
+    background-position:
+        calc(100% - 0.9rem) center,
+        calc(100% - 0.55rem) center;
+    background-repeat: no-repeat;
+    background-size: 0.35rem 0.35rem; 
+}
+
+.art-note h3 {
+    font-size: 2rem;
+    color:#d9401e;
+}
+
+.art-note-contact {
+    display: flex;
+    flex-direction: column;
+}
+
+.art-note p {
+    font-size: 1.2rem;
+    margin-top: -2rem;
+    font-family: "Rubik", sans-serif;
+    font-weight: 200;
+}
+
+.contact p {
+    font-size: 1.2rem;
+    font-family: "Rubik", sans-serif;
+    font-weight: 200;
+    margin-top: 1rem;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------ARTWORK-------------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+.shop-statement {
+    color:#ede1d1;
+    font-size: 5rem;
+    text-align: center;
+    margin-top: 10rem;
+    margin-bottom: 5rem;
+}
+
+.art-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(2rem, 4vw, 5rem);
+  padding: clamp(2rem, 5vw, 5rem);
+}
+
+.art-gallery figure {
+    display: grid;
+    display: grid;
+    min-width: 0;
+    margin: 0;
+}
+
+.art-gallery figcaption {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 40%);
+    align-items: start;
+    width: 88%;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    justify-self: center;
+}
+
+.art-caption-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+}
+
+.art-caption-artist {
+    text-align: right;
+}
+
+.art-gallery img {
+  width: 88%;
+  height: auto;
+  display: block;
+  justify-self: center;
+  margin-top: 1rem;
+}
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------ARTISTS-------------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+#picasso {
+  scroll-margin-top: 20vh; 
+}
+
+#vangogh {
+  scroll-margin-top: 20vh; 
+}
+
+#vinci {
+  scroll-margin-top: 20vh; 
+}
+
+.artist-statement {
+    color:#ede1d1;
+    font-size: 5rem;
+    text-align: center;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+/*-------arists cards----------*/
+
+.featured-artist .artist-page-featured {
+    margin-bottom: -5rem;
+}
+
+.artist-page-featured h1,
+.artist-page-featured h2,
+.artist-page-featured p {
+    color:#130907;
+}
+
+.artist-page-featured h2 {
+    margin-top: 0;
+}
+
+.artist-page-featured p {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    font-family: "Rubik", sans-serif;
+
+}
+
+.artist-page-featured {
+  width: calc(100% - 2rem);
+  max-width: 75rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  box-sizing: border-box;
+}
+
+.artist-page-featured .featured-artist-content > img {
+  margin-block: 3rem;
+}
+
+.artist-page-featured .featured-artist-content {
+  gap: 3rem;
+}
+
+.artist-page-featured .artist-info img {
+  display: block;
+  width: min(100%, 6rem);
+  height: auto;
+  margin: .5rem 0;
+
+}
+
+.artist-page-featured .artist-info .art-preview {
+    display: flex;
+    gap: 1.5rem;
+}
+
+
+/*-----------------------------------------------------------------------------------------*/
+/*---------------------------------------MEDIA QUERIES-------------------------------------*/
+/*-----------------------------------------------------------------------------------------*/
+
+
+/*-------------ART GALLERY------------------*/
+@media (max-width: 1024px) {
+  .art-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  /*-------------ARTWORK TITLE-----------------*/
+  .shop-statement {
+    font-size: 4rem;
+    margin-top: 5rem;
+  }
+
+  /*-------------ARTWORK SEARCH-------------*/
+  .artwork-overview {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+
+}
+
+.search select {
+  max-width: 100%;
+  font-size: .5rem;
+}
+
+
+.art-note p {
+  margin-top: -1.25rem;
+  line-height: 1;
+
+}
+
+.contact p {
+    margin-top: 1rem;
+}
+
+.art-note br {
+  display: none;
+}
+}
+
+@media (max-width: 600px) {
+  .art-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .art-gallery figcaption {
+    width: 92%;
+  }
+
+  .art-gallery img {
+    width: 92%;
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 1024px) {
+/*------------NAVBAR------------*/
+    .navBar ul {                 
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 0 1.25rem;
+    }
+
+    .navBar ul .home-link {
+        margin-right: 0;
+    }
+
+    .navBar ul .home-link a {
+        font-size: 2rem;
+    }
+
+    .navBar ul a {
+        font-size: 1rem;
+    }
+/*------------HERO STATEMENT-----------*/
+    .hero-statement {
+        width: auto;
+        line-height: 1.3;
+        margin: 4rem 1.25rem 0;
+        text-align: left;
+    }
+
+    .hero-statement-large {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .hero-statement-small {
+        font-size: 1rem;
+    }
+
+/*------------HERO TITLE---------------*/
+    .hero-title {
+        font-size: clamp(3rem, 15vw, 5rem);
+        left: 1.25rem;
+        bottom: -0.25em;
+    }
+/*-------------HERO IMAGE--------------*/
+.hero-image {
+  min-height: 70vh;
+}
+
+/*-------------HERO BUTTON--------------*/
+.artist-shop-button {
+    align-self: flex-start;
+    width: fit-content;
+    font-size: 1rem;
+    margin: 1.5rem 1.25rem 0;
+    padding: 0.75rem;
+    letter-spacing: .1rem;
+}
+
+/*------------FEATURED SECTION---------*/
+    .featured-work {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        gap: 2rem;
+        margin-top: 0;
+    }
+
+    .featured-cards {
+        width: min(100%, 22rem);
+    }
+
+    .featured-cards img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 22 / 25;
+    }
+
+/*-------------FEATURED ARTIST---------*/
+    .artist-statement {
+        font-size: 4rem;
+        margin-top: 5rem;
+    }
+
+
+    .featured-artist {
+        padding: 2rem 1.25rem;
+    }
+
+
+    .featured-artist-content {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        gap: 1.5rem;
+    }
+
+    .featured-artist img {
+        width: min(22rem, 100%);
+        height: auto;
+        aspect-ratio: 22 / 25;
+    }
+
+    .artist-info {
+        width: 100%;
+        text-align: center;
+    }
+
+    .artist-info h1 {
+        line-height: 1;
+    }
+
+    .artist-page-featured h2 {
+        margin-top: -4rem;
+    }
+
+    .artist-info p {
+        text-align: left;  
+        margin-left: 4rem;
+        margin-right: 4rem; 
+    }
+
+    .artist-page-featured .artist-info .art-preview {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+/*--------------COMMISSION SECTION--------*/
+    .commission-steps {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        gap: 1.5rem;
+        margin-top: 0;
+    }
+
+    .step-cards {
+        box-sizing: border-box;
+        width: min(70%, 35rem);
+    }
+
+/*--------------ARTIST APPLICATION---------*/
+    .form-v2 fieldset {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .form-v2 .form-actions {
+        grid-column: 1;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: end;
+    }
+
+    .form-v2 button {
+        margin-top: 0;
+    }
+
+/*-----------------FOOTER-----------*/
+    .footer-text {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        gap: 2rem;
+        padding-bottom: 0;
+    }
+
+    .footer p {
+        margin: 0;
+        text-align: center;
+    }
+
+    .footer-text > h1 {
+        font-size: clamp(3rem, 12vw, 6rem);
+        transform: none;
+    }
+
+    .newsletter {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
