@@ -980,9 +980,9 @@ label {
     }
 
     .artist-info p {
-        text-align: left;  
-        margin-left: 4rem;
-        margin-right: 4rem; 
+        display: block;
+        width: 80%;
+        margin-inline: auto;
     }
 
     .artist-page-featured .artist-info .art-preview {
@@ -1004,6 +1004,10 @@ label {
         box-sizing: border-box;
         width: min(70%, 35rem);
     }
+
+    .step-cards h3 {
+        line-height: 1;
+}
 
 /*--------------ARTIST APPLICATION---------*/
     .form-v2 fieldset {
@@ -1048,18 +1052,4 @@ label {
         box-sizing: border-box;
     }
 
-}
-/*--------------SMALL PHONE-----------------*/
-@media (max-width: 390px) {
-
- .step-cards h3 {
-    line-height: 1;
-}
-
- .artist-info p {
-    display: block;
-    width: 90%;
-    margin-inline: auto;
-
-}
 }
